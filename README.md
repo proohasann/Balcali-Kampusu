@@ -17,6 +17,10 @@
 
 Windows "kişisel bilgisayarınızı korudu" derse: **Ek bilgi → Yine de çalıştır.** Program imzasız olduğu için bu uyarı çıkar.
 
+### Unreal sürümü (deneme, yalnız Linux)
+
+Işığı ve gölgesi daha gerçekçi, ama bina içleri, yol tarifi, trafik, insanlar ve ses henüz yok. Ayrı ekran kartı (6 GB) ister ve kendini güncellemez: [Balcali-Kampusu-Unreal-Linux.tar.gz](https://github.com/proohasann/Balcali-Kampusu/releases/download/unreal-1.0.15/Balcali-Kampusu-Unreal-Linux.tar.gz) (1,3 GB)
+
 ## Gereken
 
 Vulkan destekli ekran kartı, 8 GB bellek, 4 GB boş disk. Ayrı ekran kartı önerilir; dahili kartta görüntü kendiliğinden hafifler.
